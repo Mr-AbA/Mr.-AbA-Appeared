@@ -2,7 +2,7 @@
 
 You well came to my profile.
 
-Then, I, Mr. AbA, am gonna tell ya who this person is.
+Then, I, ***Mr. AbA***, am gonna tell ya who this person is.
 
 bruhhhhhhh
 
@@ -10,23 +10,23 @@ bruhhhhhhh
 
 ## Who are u, Mr. AbA?
 
-THIS PERSON is who writes some codes to make games.(I cannot be in Github otherwise lol)
+**THIS PERSON** is who likes games and makes games.
 
-I also make commissions
+I also make commissions.
 
 .. and I'm a Korean man ;)
 
 ---
 ## What do you actually do?
 
-For making a game, I can write codes(luau, C#), make 3D designs, and compose songs.
+For making a game, I can write codes *(luau, C#)*, make 3D designs, and compose songs.
 
 All that things are what I have done for a long time.
 
 ---
 ## What programs do you usually use?
 
-I use Unity, Blender, Ableton Live. (and I also use Roblox Studio for commissions bruh)
+I use Unity, Visual Studio, Blender, Ableton Live. *(and I also use Roblox Studio for commissions bruh)*
 
 ---
 
